@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Clube de Jogos</title>
+</head>
+<body>
+
+    <h1>Formulário de Inscrição no Clube Progames</h1>
+
+    <form action="https://webhook.site/1c4895bc-e4ce-4c69-bf2f-931311c63bc3" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <p>
+                <label for="nome">Nome Completo:</label><br>
+                <input type="text" id="nome" name="nome_usuario" required maxlength="50" placeholder="Seu nome aqui">
+            </p>
+
+            <p>
+                <label for="email">E-mail para Contato:</label><br>
+                <input type="email" id="email" name="email_usuario" required placeholder="exemplo@email.com">
+            </p>
+
+            <p>
+                <label for="cidade">Sua Cidade:</label><br>
+                <input type="text" id="cidade" name="cidade_usuario" list="lista-cidades">
+                <datalist id="lista-cidades">
+                    <option value="Teresina"></option>
+                    <option value="Parnaíba"></option>
+                    <option value="Picos"></option>
+                    <option value="Floriano"></option>
+                </datalist>
+            </p>
+
+            <fieldset>
+                <legend>Upload de Perfil</legend>
+                <label for="foto">Foto de Perfil (Avatar):</label><br>
+                <input type="file" id="foto" name="foto_perfil">
+            </fieldset>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Preferências de Jogo</legend>
+
+            <p>
+                <label for="horas_semana">Quantas horas você joga por semana? (1 a 40):</label><br>
+                <input type="number" id="horas_semana" name="horas_jogadas" min="1" max="40" value="5">
+            </p>
+
+            <p>
+                <label for="plataforma">Plataforma Favorita:</label><br>
+                <select id="plataforma" name="plataforma_principal">
+                    <option value="">-- Selecione uma opção --</option>
+                    <optgroup label="Consoles">
+                        <option value="playstation">PlayStation</option>
+                        <option value="xbox">Xbox</option>
+                        <option value="nintendo">Nintendo Switch</option>
+                    </optgroup>
+                    <optgroup label="Outros">
+                        <option value="pc">PC Gamer</option>
+                        <option value="mobile">Celular / Mobile</option>
+                    </optgroup>
+                </select>
+            </p>
+
+            <p>Nível de Experiência:</p>
+            <label>
+                <input type="radio" name="nivel_jogador" value="iniciante" checked> Iniciante
+            </label><br>
+            <label>
+                <input type="radio" name="nivel_jogador" value="intermediario"> Intermediário
+            </label><br>
+            <label>
+                <input type="radio" name="nivel_jogador" value="avancado"> Avançado / Pro
+            </label>
+
+            <p>Gêneros de Jogos Favoritos (pode marcar vários):</p>
+            <label><input type="checkbox" name="generos" value="rpg"> RPG</label><br>
+            <label><input type="checkbox" name="generos" value="fps"> FPS / Tiro</label><br>
+            <label><input type="checkbox" name="generos" value="estratégia"> Estratégia</label><br>
+            <label><input type="checkbox" name="generos" value="esportes"> Esportes</label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Sobre Você</legend>
+            <p>
+                <label for="bio">Fale um pouco sobre seus jogos favoritos:</label><br>
+                <textarea id="bio" name="biografia_jogador" rows="4" cols="40" placeholder="Escreva aqui..."></textarea>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <details>
+            <summary>Clique para ler os termos do clube</summary>
+            <p>Prometo respeitar os outros jogadores e jogar de forma justa e saudável!</p>
+        </details>
+
+        <br>
+
+        <input type="submit" value="Enviar minha inscrição!">
+
+    </form>
+
+</body>
+</html>
